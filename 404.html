@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="zh"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Page not found · ESTHER 不二</title>
+<script>
+// 路径大小写不敏感：/opcpreview、/OpcPreview 等都跳到正确的文件夹
+(function(){
+  var known=['OPCpreview','tutorial0911','812'];
+  var parts=location.pathname.split('/'); var first=decodeURIComponent(parts[1]||'');
+  for(var i=0;i<known.length;i++){
+    if(first.toLowerCase()===known[i].toLowerCase()&&first!==known[i]){
+      parts[1]=known[i]; location.replace(parts.join('/')+location.search+location.hash); return;
+    }
+  }
+})();
+</script>
+<style>body{margin:0;min-height:100vh;display:flex;align-items:center;justify-content:center;background:#fefcf6;color:#1A1A2E;font-family:-apple-system,'Helvetica Neue',sans-serif}a{color:#1E5BA8}</style>
+</head><body><p>Page not found · <a href="/">hiesther.com</a></p></body></html>
